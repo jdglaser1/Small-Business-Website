@@ -1,11 +1,21 @@
+/* Step 3, adding some color to fonts and backgrounds*/
+
 p {
   color: #705d56;
   font-size: 18px;
 }
 
 h1{
-    color:#d26946
-    
+    color:#d26946  
+}
+h2{
+    color:#d26946  
+}
+
+
+h3{
+    color:#d26946  
+
 }
 header{
     color: #705d56;

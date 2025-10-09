@@ -10,44 +10,54 @@
     <title>Josh's Electronics Store</title>
     <script src="cc_7.js"></script> <!-- linking the source js file-->
     <link rel="stylesheet" href="style.css"> <!-- linking the css file-->
-
-
-    <!-- Creating the structured layout-->
-        <header>
-           <h1 id= "main-header">  Josh's Electronics Store</h1>
-           <p> 
-            <h3>Navigation Menu</h3>
-            
-                <li><a href = "Computers">Menu</a></li>
-                <li><a href = "Phones">Phones</a></li>
-                <li><a href = "Printers">Printers</a></li>
-                <li><a href = "Cameras">Cameras</a></li>
-            
-            
-           </p>
-        </header>
 </head>
 
 <!-- This section is the Body>-->
 
 <body>
+
+    <!-- Creating the structured layout-->
+        <header>
+           <h1 id= "main-header">  Josh's Electronics Store</h1><!-- Company Name-->
+           <p> 
+            <h3>Navigation Menu</h3>
+                <menu>
+                <a href = "Computers">Menu</a><br>
+                <a href = "Phones">Phones</a><br>
+                <a href = "Printers">Printers</a><br>
+                <a href = "Cameras">Cameras</a><br>
+                </menu>
+            
+           </p>
+        </header>
+
     <main>
         <section> <!-- This is going to be the hero section-->
+            <h3>About our Company</h3>
             <p> Here at Josh's Electronics you can shop for all of your tech gadget needs.</p>
-            <h2>Click Here to View Address</h2> <!-- This is my call to action-->
+            
+            <h2>Click The Button Please</h2> <!-- This is my call to action-->
+            <!--Starting step 4-->
+            <button id = "pressBtn"> Click Me to Change CTA</button>
+            <input type ="text" name="myText" id = "myText">
+
+
         </section>
         <!--adding a section with three <div>s advertising services-->
         <section>
             <h3>Services We Offer</h3>
-                <div>
+                <div class = "service">
                     <p>Computer Repair</p>
                 </div>
-                <div>
+                <div class = "service">
                     <p>Phone screen Repair</p>
                 </div>
-                <div>
+                <div class = "service">
                     <p>Refill printer ink</p>
                 </div>
+        </section>
+        <section>
+
         </section>
 
     </main>
@@ -60,6 +70,5 @@
             Email: Support@JoshElectronics.com 
         </p>
     </footer>
-    <script></script>
 </body>
 </html>
